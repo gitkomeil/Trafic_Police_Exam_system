@@ -2,7 +2,7 @@
 
 ## 🎬 Video Demo
 
-<URL HERE>
+<https://youtu.be/lKVgzLET3Cg>
 
 ## 📝 Description
 
